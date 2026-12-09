@@ -1,3 +1,10 @@
+# Fuzzy Diabetes Diagnosis System
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-blue?style=for-the-badge)
+![Fuzzy Logic](https://img.shields.io/badge/Fuzzy_Logic-purple?style=for-the-badge)
+
 ## Live Demo
 
 🚀 [Launch Live Application](https://fuzzy-diabetes-diagnosis-system-wtz2y7d43urtpqgtqefp4v.streamlit.app/)
@@ -5,13 +12,6 @@
 Explore the interactive system, including fuzzy logic inference, machine learning predictions, model performance and dataset visualisation.
 
 For academic and demonstration purposes only.
-
-# Fuzzy Diabetes Diagnosis System
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-blue?style=for-the-badge)
-![Fuzzy Logic](https://img.shields.io/badge/Fuzzy_Logic-purple?style=for-the-badge)
 
 ## Project Overview
 
