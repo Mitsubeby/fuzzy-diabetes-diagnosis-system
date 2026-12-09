@@ -54,7 +54,14 @@ streamlit run app.py
 
 ## System Screenshots
 
-Screenshots will be added soon.
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Patient Diagnosis
+![Patient Diagnosis](screenshots/diagnosis.png)
+
+### Model Performance
+![Model Performance](screenshots/model-performance.png)
 
 ## Developer
 
