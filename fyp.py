@@ -13,7 +13,7 @@ from sklearn.ensemble import RandomForestClassifier
 # ---------------------------
 
 # Tukar path/nama file kalau perlu
-DATA_PATH = "D:/FYP/diabetes.csv"
+DATA_PATH = "diabetes.csv"
 
 df = pd.read_csv(DATA_PATH)
 
