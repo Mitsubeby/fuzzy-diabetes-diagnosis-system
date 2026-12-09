@@ -1,3 +1,11 @@
+## Live Demo
+
+🚀 [Launch Live Application](https://fuzzy-diabetes-diagnosis-system-wtz2y7d43urtpqgtqefp4v.streamlit.app/)
+
+Explore the interactive system, including fuzzy logic inference, machine learning predictions, model performance and dataset visualisation.
+
+For academic and demonstration purposes only.
+
 # Fuzzy Diabetes Diagnosis System
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
