@@ -1,0 +1,32 @@
+{
+    "feature_mins": {
+        "Pregnancies": 0.0,
+        "Glucose": 57.0,
+        "BloodPressure": 24.0,
+        "SkinThickness": 7.0,
+        "Insulin": 16.0,
+        "BMI": 18.2,
+        "DiabetesPedigreeFunction": 0.084,
+        "Age": 21.0
+    },
+    "feature_maxs": {
+        "Pregnancies": 17.0,
+        "Glucose": 198.0,
+        "BloodPressure": 122.0,
+        "SkinThickness": 60.0,
+        "Insulin": 744.0,
+        "BMI": 67.1,
+        "DiabetesPedigreeFunction": 2.329,
+        "Age": 81.0
+    },
+    "feature_order": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+    ]
+}
