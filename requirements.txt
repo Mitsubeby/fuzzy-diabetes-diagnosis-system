@@ -1,0 +1,10 @@
+streamlit
+streamlit-option-menu
+streamlit-lottie
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+reportlab
+Pillow
