@@ -54,14 +54,35 @@ streamlit run app.py
 
 ## System Screenshots
 
-### Home Page
+### 1. Home Page
+The main interface of the Fuzzy Diabetes Diagnosis System.
+
 ![Home Page](screenshots/home.png)
 
-### Patient Diagnosis
+### 2. Patient Diagnosis
+Individual diabetes risk assessment using patient health parameters.
+
 ![Patient Diagnosis](screenshots/diagnosis.png)
 
-### Model Performance
+### 3. Batch Prediction
+Diabetes risk prediction for multiple records.
+
+![Batch Prediction](screenshots/batch-prediction.png)
+
+### 4. Model Performance
+Performance evaluation and comparison of machine learning models.
+
 ![Model Performance](screenshots/model-performance.png)
+
+### 5. Dataset Explorer
+Interactive exploration and visualisation of the diabetes dataset.
+
+![Dataset Explorer](screenshots/dataset-explorer.png)
+
+### 6. Fuzzy Rules
+Visualisation of the fuzzy rule-based inference system.
+
+![Fuzzy Rules](screenshots/fuzzy-rule.png)
 
 ## Developer
 
