@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+diagnosis_log.csv
+diagnosis_log_session.csv
+.env
+__pycache__/
+.venv/
+venv/
